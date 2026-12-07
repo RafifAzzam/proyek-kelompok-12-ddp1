@@ -19,8 +19,8 @@ RAW_TOPICS = [
         "description": "Menyusun pernyataan logis dan mengevaluasi nilai kebenaran dengan menggunakan kuantor.",
         "badge": "🔷",
         "lessons": [
-            {"id": "matdis-set-basics", "title": "Kuantor", "duration": "8 menit", "summary": "Mengenal konsep kuantor universal (semua) dan eksistensial (ada/sebagian).", "is_locked": True},
-            {"id": "matdis-set-basics", "title": "Kuantor Bersarang", "duration": "8 menit", "summary": "Memahami pernyataan yang mengandung lebih dari satu kuantor (bersarang).", "is_locked": True},
+            {"id": "matdis-kuantor", "title": "Kuantor", "duration": "8 menit", "summary": "Mengenal konsep kuantor universal (semua) dan eksistensial (ada/sebagian).", "is_locked": True},
+            {"id": "matdis-kuantor-bersarang", "title": "Kuantor Bersarang", "duration": "8 menit", "summary": "Memahami pernyataan yang mengandung lebih dari satu kuantor (bersarang).", "is_locked": True},
         ],
     },
     {
@@ -96,16 +96,45 @@ RAW_LESSONS = {
         ]},
         {"id": "step-8", "type": "quiz", "badge": "Latihan 4", "question": "Kontraposisi yang ekuivalen dengan p -> q adalah...", "choices": [{"id": "A", "text": "q -> p"}, {"id": "B", "text": "NOT p -> NOT q"}, {"id": "C", "text": "NOT q -> NOT p"}, {"id": "D", "text": "p AND q"}], "answer": "C", "explanation": "Kontraposisi diperoleh dengan menukar posisi anteseden dan konsekuen, lalu menegasikan keduanya."},
     ]},
-    "matdis-set-basics": {"steps": [
-        {"id": "step-1", "type": "material", "badge": "Konsep Dasar", "title": "Pengertian Himpunan", "content_blocks": [
-            {"type": "paragraph", "text": "<strong>Himpunan</strong> adalah kumpulan objek berbeda yang terdefinisi dengan jelas. Objeknya disebut anggota. Contoh: <code>A = {1, 2, 3}</code>."},
-            {"type": "code", "code": "2 ∈ A   # 2 anggota A\n5 ∉ A   # 5 bukan anggota A\n{1, 2} ⊆ A  # subset dari A"},
+    "matdis-kuantor": {"steps": [
+        {"id": "step-1", "type": "material", "badge": "Konsep Dasar", "title": "Kuantor Universal dan Eksistensial", "content_blocks": [
+            {"type": "paragraph", "text": "Kuantor menyatakan berapa banyak anggota domain yang memenuhi suatu predikat. Kuantor universal dibaca 'untuk setiap', sedangkan kuantor eksistensial dibaca 'ada setidaknya satu'. Domain pembicaraan harus jelas."},
+            {"type": "image", "src": "/static/learning/notes/kuantor-dasar.svg", "alt": "Catatan materi: kuantor universal dan eksistensial."},
+            {"type": "callout", "title": "Periksa domainnya", "items": ["Pernyataan berkuantor dinilai berdasarkan seluruh domain yang disebutkan.", "Universal benar jika semua anggota memenuhi predikat; satu contoh penyangkal membuatnya salah.", "Eksistensial benar jika ditemukan minimal satu anggota yang memenuhi predikat."]},
         ]},
-        {"id": "step-2", "type": "quiz", "badge": "Latihan", "question": "Jika A = {1, 2, 3} dan B = {3, 4}, maka A ∩ B adalah…", "choices": [{"id": "A", "text": "{1, 2, 3, 4}"}, {"id": "B", "text": "{3}"}, {"id": "C", "text": "{1, 2}"}, {"id": "D", "text": "∅"}], "answer": "B", "explanation": "Irisan berisi anggota yang terdapat di kedua himpunan; hanya 3."},
-        {"id": "step-3", "type": "material", "badge": "Operasi", "title": "Gabungan dan Komplemen", "content_blocks": [
-            {"type": "paragraph", "text": "Gabungan <code>A ∪ B</code> memuat anggota A atau B. Irisan <code>A ∩ B</code> memuat anggota keduanya. Komplemen <code>Aᶜ</code> memuat anggota semesta yang bukan anggota A."},
-            {"type": "callout", "title": "Hukum De Morgan", "items": ["<code>(A ∪ B)ᶜ = Aᶜ ∩ Bᶜ</code>", "<code>(A ∩ B)ᶜ = Aᶜ ∪ Bᶜ</code>"]},
+        {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Pada domain bilangan bulat, apa nilai kebenaran THERE EXISTS x such that x * x = 9?", "choices": [{"id": "A", "text": "True"}, {"id": "B", "text": "False"}, {"id": "C", "text": "Tidak bisa ditentukan"}, {"id": "D", "text": "Benar hanya untuk semua x"}], "answer": "A", "explanation": "Ada bilangan bulat, misalnya 3, yang kuadratnya 9; -3 juga memenuhi."},
+        {"id": "step-3", "type": "material", "badge": "Negasi Kuantor", "title": "Menyangkal Pernyataan Berkuantor", "content_blocks": [
+            {"type": "paragraph", "text": "Untuk menegasikan kuantor, tukar universal dengan eksistensial (atau sebaliknya), lalu negasikan predikatnya. Negasi dari 'semua memenuhi' berarti 'ada yang tidak memenuhi'."},
+            {"type": "image", "src": "/static/learning/notes/kuantor-negasi.svg", "alt": "Catatan materi: negasi kuantor."},
+            {"type": "callout", "title": "Hindari salah tafsir", "items": ["'Tidak semua' berarti ada setidaknya satu yang tidak memenuhi, bukan berarti tidak ada yang memenuhi.", "'Tidak ada yang memenuhi' berarti setiap anggota tidak memenuhi predikat.", "Kuantor dan negasi predikat sama-sama berubah saat negasi dipindahkan ke dalam kalimat."]},
         ]},
+        {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Negasi dari 'semua mahasiswa hadir' adalah...", "choices": [{"id": "A", "text": "Tidak ada mahasiswa yang hadir"}, {"id": "B", "text": "Ada mahasiswa yang tidak hadir"}, {"id": "C", "text": "Semua mahasiswa tidak hadir"}, {"id": "D", "text": "Ada mahasiswa yang hadir"}], "answer": "B", "explanation": "Negasi kuantor universal menjadi eksistensial dan predikatnya dinegasikan: ada mahasiswa yang tidak hadir."},
+        {"id": "step-5", "type": "material", "badge": "Translasi", "title": "Mengubah Kalimat Menjadi Notasi", "content_blocks": [
+            {"type": "paragraph", "text": "Saat menerjemahkan kalimat, tentukan domain dan predikat terlebih dahulu. Untuk kalimat tentang kelompok tertentu, gunakan implikasi pada bentuk universal dan konjungsi pada bentuk eksistensial."},
+            {"type": "image", "src": "/static/learning/notes/kuantor-translasi.svg", "alt": "Catatan materi: translasi kalimat ke notasi kuantor."},
+            {"type": "callout", "title": "Pola translasi", "items": ["'Semua A adalah B': FOR ALL x, A(x) -> B(x).", "'Ada A yang B': THERE EXISTS x, A(x) AND B(x).", "'Ada A yang bukan B': THERE EXISTS x, A(x) AND NOT B(x).", "Perhatikan kata 'semua', 'ada', dan 'tidak' karena menentukan kuantor serta operatornya."]},
+        ]},
+        {"id": "step-6", "type": "quiz", "badge": "Latihan 3", "question": "Notasi untuk 'ada bilangan bulat yang lebih kecil dari nol' adalah...", "choices": [{"id": "A", "text": "FOR ALL x in Z, x < 0"}, {"id": "B", "text": "THERE EXISTS x in Z, x < 0"}, {"id": "C", "text": "THERE EXISTS x in Z, x >= 0"}, {"id": "D", "text": "FOR ALL x in Z, x >= 0"}], "answer": "B", "explanation": "Kata 'ada' memakai kuantor eksistensial; domainnya bilangan bulat dan predikatnya x < 0."},
+    ]},
+    "matdis-kuantor-bersarang": {"steps": [
+        {"id": "step-1", "type": "material", "badge": "Kuantor Ganda", "title": "Membaca Kuantor Bersarang", "content_blocks": [
+            {"type": "paragraph", "text": "Kuantor bersarang adalah pernyataan yang memakai lebih dari satu kuantor. Bacalah dari kiri ke kanan dan perhatikan cakupan masing-masing kuantor serta domain variabelnya."},
+            {"type": "image", "src": "/static/learning/notes/kuantor-bersarang-dasar.svg", "alt": "Catatan materi: membaca kuantor bersarang."},
+            {"type": "callout", "title": "Urutan kuantor itu penting", "items": ["FOR ALL x THERE EXISTS y tidak selalu setara dengan THERE EXISTS y FOR ALL x.", "Pada bentuk pertama, nilai y dapat bergantung pada x.", "Pada bentuk kedua, satu nilai y harus memenuhi semua nilai x."]},
+        ]},
+        {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Pada bilangan bulat, mana yang benar: 'untuk setiap x ada y sehingga y > x'?", "choices": [{"id": "A", "text": "FOR ALL x THERE EXISTS y, y > x"}, {"id": "B", "text": "THERE EXISTS y FOR ALL x, y > x"}, {"id": "C", "text": "FOR ALL y THERE EXISTS x, y > x"}, {"id": "D", "text": "THERE EXISTS x FOR ALL y, y > x"}], "answer": "A", "explanation": "Untuk setiap bilangan bulat x, pilih y = x + 1. Nilai y boleh berbeda mengikuti x."},
+        {"id": "step-3", "type": "material", "badge": "Contoh dan Urutan", "title": "Membandingkan Dua Urutan", "content_blocks": [
+            {"type": "paragraph", "text": "Gunakan contoh konkret untuk menguji apakah urutan kuantor benar-benar menyatakan hal yang sama. Pada domain bilangan bulat, setiap bilangan punya bilangan yang lebih besar, tetapi tidak ada satu bilangan bulat yang lebih besar dari semua bilangan bulat."},
+            {"type": "image", "src": "/static/learning/notes/kuantor-bersarang-urutan.svg", "alt": "Catatan materi: perbedaan urutan kuantor."},
+            {"type": "callout", "title": "Strategi memeriksa kebenaran", "items": ["Untuk membuktikan universal, periksa setiap anggota domain atau gunakan argumen umum.", "Untuk membuktikan eksistensial, berikan satu contoh yang memenuhi.", "Untuk menyangkal universal, berikan contoh penyangkal; untuk menyangkal eksistensial, tunjukkan tidak ada contoh yang memenuhi."]},
+        ]},
+        {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Apa makna THERE EXISTS y FOR ALL x, P(x, y)?", "choices": [{"id": "A", "text": "Untuk setiap x, boleh memilih y yang berbeda"}, {"id": "B", "text": "Ada satu y yang memenuhi P untuk setiap x"}, {"id": "C", "text": "Tidak ada x yang memenuhi P"}, {"id": "D", "text": "Untuk setiap y ada x yang memenuhi P"}], "answer": "B", "explanation": "Kuantor eksistensial berada di luar, jadi satu nilai y harus berlaku untuk semua x."},
+        {"id": "step-5", "type": "material", "badge": "Negasi Bersarang", "title": "Menegasikan Beberapa Kuantor", "content_blocks": [
+            {"type": "paragraph", "text": "Negasikan kuantor satu per satu dari luar ke dalam: setiap FOR ALL berubah menjadi THERE EXISTS, setiap THERE EXISTS berubah menjadi FOR ALL, dan predikat akhirnya dinegasikan."},
+            {"type": "image", "src": "/static/learning/notes/kuantor-bersarang-negasi.svg", "alt": "Catatan materi: negasi kuantor bersarang."},
+            {"type": "callout", "title": "Cek hasil negasi", "items": ["Tukar semua kuantor di dalam pernyataan.", "Jangan mengubah urutan kuantor saat menegasikan.", "Negasikan predikat setelah seluruh kuantor ditukar."]},
+        ]},
+        {"id": "step-6", "type": "quiz", "badge": "Latihan 3", "question": "Negasi dari FOR ALL x THERE EXISTS y, P(x, y) adalah...", "choices": [{"id": "A", "text": "FOR ALL x FOR ALL y, NOT P(x, y)"}, {"id": "B", "text": "THERE EXISTS x FOR ALL y, NOT P(x, y)"}, {"id": "C", "text": "THERE EXISTS x THERE EXISTS y, NOT P(x, y)"}, {"id": "D", "text": "FOR ALL x THERE EXISTS y, NOT P(x, y)"}], "answer": "B", "explanation": "Kuantor universal pertama menjadi eksistensial, kuantor eksistensial kedua menjadi universal, lalu P dinegasikan."},
     ]},
     "matdis-relasi": {"steps": [
         {"id": "step-1", "type": "material", "badge": "Relasi", "title": "Pasangan Berurutan", "content_blocks": [
@@ -125,13 +154,13 @@ RAW_LESSONS = {
         {"id": "step-2", "type": "quiz", "badge": "Latihan", "question": "Jika f(x) = 2x + 1, berapakah f(3)?", "choices": [{"id": "A", "text": "5"}, {"id": "B", "text": "6"}, {"id": "C", "text": "7"}, {"id": "D", "text": "8"}], "answer": "C", "explanation": "f(3) = 2(3) + 1 = 7."},
         {"id": "step-3", "type": "material", "badge": "Komposisi", "title": "Komposisi Fungsi", "content_blocks": [
             {"type": "paragraph", "text": "Komposisi <code>(g ∘ f)(x)</code> berarti memasukkan hasil f ke dalam g, yaitu <code>g(f(x))</code>. Urutan pengerjaan dimulai dari fungsi paling dalam."},
-            {"type": "code", "code": "f(x) = x + 1\ng(x) = 2x\n(g ∘ f)(3) = g(4) = 8"},
+            {"type": "code", "code": "f(x) = x + 1\ng(x) = 2x\n(g composition f)(3) = g(4) = 8"},
         ]},
     ]},
     "matdis-pencacahan": {"steps": [
         {"id": "step-1", "type": "material", "badge": "Aturan Dasar", "title": "Aturan Penjumlahan dan Perkalian", "content_blocks": [
             {"type": "paragraph", "text": "Aturan penjumlahan dipakai untuk pilihan yang saling lepas (pilih A atau B). Aturan perkalian dipakai untuk tahapan berurutan (lakukan A lalu B)."},
-            {"type": "code", "code": "3 pilihan minuman dan 2 pilihan ukuran\nBanyak kombinasi = 3 × 2 = 6"},
+            {"type": "code", "code": "3 pilihan minuman dan 2 pilihan ukuran\nBanyak kombinasi = 3 times 2 = 6"},
         ]},
         {"id": "step-2", "type": "quiz", "badge": "Latihan", "question": "Ada 4 baju dan 3 celana. Berapa pasangan pakaian yang dapat dipilih?", "choices": [{"id": "A", "text": "7"}, {"id": "B", "text": "12"}, {"id": "C", "text": "16"}, {"id": "D", "text": "24"}], "answer": "B", "explanation": "Untuk setiap baju ada 3 pilihan celana, jadi 4 × 3 = 12."},
         {"id": "step-3", "type": "material", "badge": "Permutasi dan Kombinasi", "title": "Urutan Penting atau Tidak?", "content_blocks": [

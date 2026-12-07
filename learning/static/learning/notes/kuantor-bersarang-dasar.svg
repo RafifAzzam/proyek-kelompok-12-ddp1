@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 628" role="img" aria-label="Membaca Kuantor Bersarang">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f7f5ff"/><stop offset="1" stop-color="#eeebff"/></linearGradient></defs>
+<rect width="1000" height="628" rx="28" fill="url(#bg)"/>
+<rect x="36" y="28" width="246" height="34" rx="17" fill="#e1dcff"/>
+<text x="54" y="51" class="tag">CATATAN MATERI</text>
+<text x="36" y="108" class="title">Membaca Kuantor Bersarang</text>
+<text x="36" y="140" class="subtitle">Kuantor bersarang memakai lebih dari satu kuantor dalam satu pernyataan.</text>
+<rect x="36" y="160" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="198" class="section">Baca dari kiri ke kanan</text><circle cx="70" cy="225" r="4" fill="#6d5ce8"/><text x="88" y="232" class="body">∀x ∃y P(x,y): untuk setiap x, ada y yang memenuhi.</text><circle cx="70" cy="259" r="4" fill="#6d5ce8"/><text x="88" y="266" class="body">∃y ∀x P(x,y): ada satu y yang memenuhi untuk semua x.</text><rect x="36" y="306" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="344" class="section">Cakupan variabel</text><circle cx="70" cy="371" r="4" fill="#6d5ce8"/><text x="88" y="378" class="body">Pada ∀x ∃y, nilai y boleh bergantung pada x.</text><circle cx="70" cy="405" r="4" fill="#6d5ce8"/><text x="88" y="412" class="body">Pada ∃y ∀x, y yang sama harus cocok untuk semua x.</text><rect x="36" y="452" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="490" class="section">Kunci</text><circle cx="70" cy="517" r="4" fill="#6d5ce8"/><text x="88" y="524" class="body">Pastikan domain setiap variabel jelas.</text><circle cx="70" cy="551" r="4" fill="#6d5ce8"/><text x="88" y="558" class="body">Urutan kuantor dapat mengubah arti dan nilai kebenaran.</text>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; }
+.tag { font-size: 16px; font-weight: 700; fill: #5b4bd6; letter-spacing: 1px; }
+.title { font-size: 31px; font-weight: 700; fill: #242239; }
+.subtitle { font-size: 18px; fill: #5e5c70; }
+.section { font-size: 21px; font-weight: 700; fill: #5144c2; }
+.body { font-size: 19px; fill: #343346; }
+</style></svg>

@@ -170,7 +170,7 @@
             } else if (block.type === 'image') {
                 contentHtml += `
                     <figure class="step-media-box">
-                        <img src="${escapeHtml(block.src)}" alt="${escapeHtml(block.caption || 'Ilustrasi')}" class="step-img" />
+                        <img src="${escapeHtml(block.src)}" alt="${escapeHtml(block.alt || block.caption || 'Ilustrasi')}" class="step-img" />
                         ${block.caption ? `<figcaption class="step-img-caption">${escapeHtml(block.caption)}</figcaption>` : ''}
                     </figure>
                 `;
@@ -188,7 +188,7 @@
         // Untuk materi: Tombol langsung aktif untuk lanjut
         btnAction.disabled = false;
         btnAction.className = 'btn-primary btn-block';
-        btnAction.innerHTML = 'Lanjutkan &rarr;';
+        btnAction.textContent = 'Lanjutkan \u2192';
         isCurrentStepPassed = true;
     }
 
@@ -287,7 +287,7 @@
             });
 
             showFeedback(true, 'Luar biasa, jawabanmu benar!', step.explanation);
-            btnAction.textContent = 'Lanjutkan &rarr;';
+            btnAction.textContent = 'Lanjutkan \u2192';
             btnAction.disabled = false;
         } else {
             // Jawaban SALAH

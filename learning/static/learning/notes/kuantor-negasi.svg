@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 628" role="img" aria-label="Negasi Kuantor">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f7f5ff"/><stop offset="1" stop-color="#eeebff"/></linearGradient></defs>
+<rect width="1000" height="628" rx="28" fill="url(#bg)"/>
+<rect x="36" y="28" width="246" height="34" rx="17" fill="#e1dcff"/>
+<text x="54" y="51" class="tag">CATATAN MATERI</text>
+<text x="36" y="108" class="title">Negasi Kuantor</text>
+<text x="36" y="140" class="subtitle">Untuk menyangkal kuantor, tukar jenis kuantornya dan negasikan predikat.</text>
+<rect x="36" y="160" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="198" class="section">Dua aturan utama</text><circle cx="70" cy="225" r="4" fill="#6d5ce8"/><text x="88" y="232" class="body">¬(∀x P(x))  setara dengan  ∃x ¬P(x)</text><circle cx="70" cy="259" r="4" fill="#6d5ce8"/><text x="88" y="266" class="body">¬(∃x P(x))  setara dengan  ∀x ¬P(x)</text><rect x="36" y="306" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="344" class="section">Contoh kalimat</text><circle cx="70" cy="371" r="4" fill="#6d5ce8"/><text x="88" y="378" class="body">Negasi dari &quot;semua siswa hadir&quot; adalah:</text><circle cx="70" cy="405" r="4" fill="#6d5ce8"/><text x="88" y="412" class="body">&quot;Ada siswa yang tidak hadir.&quot;</text><rect x="36" y="452" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="490" class="section">Bedakan maknanya</text><circle cx="70" cy="517" r="4" fill="#6d5ce8"/><text x="88" y="524" class="body">&quot;Tidak semua lulus&quot; berarti minimal ada satu yang tidak lulus.</text><circle cx="70" cy="551" r="4" fill="#6d5ce8"/><text x="88" y="558" class="body">Itu berbeda dari &quot;tidak ada yang lulus&quot;.</text>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; }
+.tag { font-size: 16px; font-weight: 700; fill: #5b4bd6; letter-spacing: 1px; }
+.title { font-size: 31px; font-weight: 700; fill: #242239; }
+.subtitle { font-size: 18px; fill: #5e5c70; }
+.section { font-size: 21px; font-weight: 700; fill: #5144c2; }
+.body { font-size: 19px; fill: #343346; }
+</style></svg>

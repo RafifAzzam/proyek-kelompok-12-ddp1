@@ -80,7 +80,7 @@
             <!-- Action Button Row -->
             <div class="dock-button-wrapper">
                 <button id="btn-action" class="btn-primary btn-block">
-                    Lanjutkan &rarr;
+                    Lanjutkan &#8594;
                 </button>
             </div>
         </div>
@@ -94,5 +94,5 @@
     const LESSON_XP = {{ lesson.xp_reward }};
     const LESSON_STEPS = {{ steps_json|safe }};
 </script>
-<script src="{% static 'learning/quiz.js' %}"></script>
+<script src="{% static 'learning/quiz.js' %}?v=2"></script>
 {% endblock %}
