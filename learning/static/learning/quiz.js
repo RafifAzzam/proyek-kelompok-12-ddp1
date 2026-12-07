@@ -170,7 +170,7 @@
             } else if (block.type === 'image') {
                 contentHtml += `
                     <figure class="step-media-box">
-                        <img src="${escapeHtml(block.src)}" alt="${escapeHtml(block.alt || block.caption || 'Ilustrasi')}" class="step-img" />
+                        <img src="${escapeHtml(block.src)}" alt="${escapeHtml(block.alt || block.caption || 'Ilustrasi')}" class="step-img ${block.is_note ? 'step-note-img' : ''}" />
                         ${block.caption ? `<figcaption class="step-img-caption">${escapeHtml(block.caption)}</figcaption>` : ''}
                     </figure>
                 `;

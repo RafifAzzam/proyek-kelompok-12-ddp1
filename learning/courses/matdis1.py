@@ -99,19 +99,19 @@ RAW_LESSONS = {
     "matdis-kuantor": {"steps": [
         {"id": "step-1", "type": "material", "badge": "Konsep Dasar", "title": "Kuantor Universal dan Eksistensial", "content_blocks": [
             {"type": "paragraph", "text": "Kuantor menyatakan berapa banyak anggota domain yang memenuhi suatu predikat. Kuantor universal dibaca 'untuk setiap', sedangkan kuantor eksistensial dibaca 'ada setidaknya satu'. Domain pembicaraan harus jelas."},
-            {"type": "image", "src": "/static/learning/notes/kuantor-dasar.svg", "alt": "Catatan materi: kuantor universal dan eksistensial."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/kuantor-dasar.svg", "alt": "Catatan materi: kuantor universal dan eksistensial."},
             {"type": "callout", "title": "Periksa domainnya", "items": ["Pernyataan berkuantor dinilai berdasarkan seluruh domain yang disebutkan.", "Universal benar jika semua anggota memenuhi predikat; satu contoh penyangkal membuatnya salah.", "Eksistensial benar jika ditemukan minimal satu anggota yang memenuhi predikat."]},
         ]},
         {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Pada domain bilangan bulat, apa nilai kebenaran THERE EXISTS x such that x * x = 9?", "choices": [{"id": "A", "text": "True"}, {"id": "B", "text": "False"}, {"id": "C", "text": "Tidak bisa ditentukan"}, {"id": "D", "text": "Benar hanya untuk semua x"}], "answer": "A", "explanation": "Ada bilangan bulat, misalnya 3, yang kuadratnya 9; -3 juga memenuhi."},
         {"id": "step-3", "type": "material", "badge": "Negasi Kuantor", "title": "Menyangkal Pernyataan Berkuantor", "content_blocks": [
             {"type": "paragraph", "text": "Untuk menegasikan kuantor, tukar universal dengan eksistensial (atau sebaliknya), lalu negasikan predikatnya. Negasi dari 'semua memenuhi' berarti 'ada yang tidak memenuhi'."},
-            {"type": "image", "src": "/static/learning/notes/kuantor-negasi.svg", "alt": "Catatan materi: negasi kuantor."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/kuantor-negasi.svg", "alt": "Catatan materi: negasi kuantor."},
             {"type": "callout", "title": "Hindari salah tafsir", "items": ["'Tidak semua' berarti ada setidaknya satu yang tidak memenuhi, bukan berarti tidak ada yang memenuhi.", "'Tidak ada yang memenuhi' berarti setiap anggota tidak memenuhi predikat.", "Kuantor dan negasi predikat sama-sama berubah saat negasi dipindahkan ke dalam kalimat."]},
         ]},
         {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Negasi dari 'semua mahasiswa hadir' adalah...", "choices": [{"id": "A", "text": "Tidak ada mahasiswa yang hadir"}, {"id": "B", "text": "Ada mahasiswa yang tidak hadir"}, {"id": "C", "text": "Semua mahasiswa tidak hadir"}, {"id": "D", "text": "Ada mahasiswa yang hadir"}], "answer": "B", "explanation": "Negasi kuantor universal menjadi eksistensial dan predikatnya dinegasikan: ada mahasiswa yang tidak hadir."},
         {"id": "step-5", "type": "material", "badge": "Translasi", "title": "Mengubah Kalimat Menjadi Notasi", "content_blocks": [
             {"type": "paragraph", "text": "Saat menerjemahkan kalimat, tentukan domain dan predikat terlebih dahulu. Untuk kalimat tentang kelompok tertentu, gunakan implikasi pada bentuk universal dan konjungsi pada bentuk eksistensial."},
-            {"type": "image", "src": "/static/learning/notes/kuantor-translasi.svg", "alt": "Catatan materi: translasi kalimat ke notasi kuantor."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/kuantor-translasi.svg", "alt": "Catatan materi: translasi kalimat ke notasi kuantor."},
             {"type": "callout", "title": "Pola translasi", "items": ["'Semua A adalah B': FOR ALL x, A(x) -> B(x).", "'Ada A yang B': THERE EXISTS x, A(x) AND B(x).", "'Ada A yang bukan B': THERE EXISTS x, A(x) AND NOT B(x).", "Perhatikan kata 'semua', 'ada', dan 'tidak' karena menentukan kuantor serta operatornya."]},
         ]},
         {"id": "step-6", "type": "quiz", "badge": "Latihan 3", "question": "Notasi untuk 'ada bilangan bulat yang lebih kecil dari nol' adalah...", "choices": [{"id": "A", "text": "FOR ALL x in Z, x < 0"}, {"id": "B", "text": "THERE EXISTS x in Z, x < 0"}, {"id": "C", "text": "THERE EXISTS x in Z, x >= 0"}, {"id": "D", "text": "FOR ALL x in Z, x >= 0"}], "answer": "B", "explanation": "Kata 'ada' memakai kuantor eksistensial; domainnya bilangan bulat dan predikatnya x < 0."},
@@ -119,43 +119,50 @@ RAW_LESSONS = {
     "matdis-kuantor-bersarang": {"steps": [
         {"id": "step-1", "type": "material", "badge": "Kuantor Ganda", "title": "Membaca Kuantor Bersarang", "content_blocks": [
             {"type": "paragraph", "text": "Kuantor bersarang adalah pernyataan yang memakai lebih dari satu kuantor. Bacalah dari kiri ke kanan dan perhatikan cakupan masing-masing kuantor serta domain variabelnya."},
-            {"type": "image", "src": "/static/learning/notes/kuantor-bersarang-dasar.svg", "alt": "Catatan materi: membaca kuantor bersarang."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/kuantor-bersarang-dasar.svg", "alt": "Catatan materi: membaca kuantor bersarang."},
             {"type": "callout", "title": "Urutan kuantor itu penting", "items": ["FOR ALL x THERE EXISTS y tidak selalu setara dengan THERE EXISTS y FOR ALL x.", "Pada bentuk pertama, nilai y dapat bergantung pada x.", "Pada bentuk kedua, satu nilai y harus memenuhi semua nilai x."]},
         ]},
         {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Pada bilangan bulat, mana yang benar: 'untuk setiap x ada y sehingga y > x'?", "choices": [{"id": "A", "text": "FOR ALL x THERE EXISTS y, y > x"}, {"id": "B", "text": "THERE EXISTS y FOR ALL x, y > x"}, {"id": "C", "text": "FOR ALL y THERE EXISTS x, y > x"}, {"id": "D", "text": "THERE EXISTS x FOR ALL y, y > x"}], "answer": "A", "explanation": "Untuk setiap bilangan bulat x, pilih y = x + 1. Nilai y boleh berbeda mengikuti x."},
         {"id": "step-3", "type": "material", "badge": "Contoh dan Urutan", "title": "Membandingkan Dua Urutan", "content_blocks": [
             {"type": "paragraph", "text": "Gunakan contoh konkret untuk menguji apakah urutan kuantor benar-benar menyatakan hal yang sama. Pada domain bilangan bulat, setiap bilangan punya bilangan yang lebih besar, tetapi tidak ada satu bilangan bulat yang lebih besar dari semua bilangan bulat."},
-            {"type": "image", "src": "/static/learning/notes/kuantor-bersarang-urutan.svg", "alt": "Catatan materi: perbedaan urutan kuantor."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/kuantor-bersarang-urutan.svg", "alt": "Catatan materi: perbedaan urutan kuantor."},
             {"type": "callout", "title": "Strategi memeriksa kebenaran", "items": ["Untuk membuktikan universal, periksa setiap anggota domain atau gunakan argumen umum.", "Untuk membuktikan eksistensial, berikan satu contoh yang memenuhi.", "Untuk menyangkal universal, berikan contoh penyangkal; untuk menyangkal eksistensial, tunjukkan tidak ada contoh yang memenuhi."]},
         ]},
         {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Apa makna THERE EXISTS y FOR ALL x, P(x, y)?", "choices": [{"id": "A", "text": "Untuk setiap x, boleh memilih y yang berbeda"}, {"id": "B", "text": "Ada satu y yang memenuhi P untuk setiap x"}, {"id": "C", "text": "Tidak ada x yang memenuhi P"}, {"id": "D", "text": "Untuk setiap y ada x yang memenuhi P"}], "answer": "B", "explanation": "Kuantor eksistensial berada di luar, jadi satu nilai y harus berlaku untuk semua x."},
         {"id": "step-5", "type": "material", "badge": "Negasi Bersarang", "title": "Menegasikan Beberapa Kuantor", "content_blocks": [
             {"type": "paragraph", "text": "Negasikan kuantor satu per satu dari luar ke dalam: setiap FOR ALL berubah menjadi THERE EXISTS, setiap THERE EXISTS berubah menjadi FOR ALL, dan predikat akhirnya dinegasikan."},
-            {"type": "image", "src": "/static/learning/notes/kuantor-bersarang-negasi.svg", "alt": "Catatan materi: negasi kuantor bersarang."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/kuantor-bersarang-negasi.svg", "alt": "Catatan materi: negasi kuantor bersarang."},
             {"type": "callout", "title": "Cek hasil negasi", "items": ["Tukar semua kuantor di dalam pernyataan.", "Jangan mengubah urutan kuantor saat menegasikan.", "Negasikan predikat setelah seluruh kuantor ditukar."]},
         ]},
         {"id": "step-6", "type": "quiz", "badge": "Latihan 3", "question": "Negasi dari FOR ALL x THERE EXISTS y, P(x, y) adalah...", "choices": [{"id": "A", "text": "FOR ALL x FOR ALL y, NOT P(x, y)"}, {"id": "B", "text": "THERE EXISTS x FOR ALL y, NOT P(x, y)"}, {"id": "C", "text": "THERE EXISTS x THERE EXISTS y, NOT P(x, y)"}, {"id": "D", "text": "FOR ALL x THERE EXISTS y, NOT P(x, y)"}], "answer": "B", "explanation": "Kuantor universal pertama menjadi eksistensial, kuantor eksistensial kedua menjadi universal, lalu P dinegasikan."},
     ]},
     "matdis-relasi": {"steps": [
-        {"id": "step-1", "type": "material", "badge": "Relasi", "title": "Pasangan Berurutan", "content_blocks": [
-            {"type": "paragraph", "text": "Relasi dari A ke B adalah himpunan bagian dari <code>A × B</code>. Pasangan <code>(a, b)</code> menunjukkan bahwa a berelasi dengan b."},
-            {"type": "code", "code": "A = {1, 2}\nR = {(1, 1), (2, 2), (1, 2)}"},
+        {"id": "step-1", "type": "material", "badge": "Aturan Dasar", "title": "Aturan Inferensi Proposisional", "content_blocks": [
+            {"type": "paragraph", "text": "Argumen terdiri dari premis dan kesimpulan. Aturan inferensi adalah pola valid yang menunjukkan bahwa kesimpulan mengikuti premis."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/inferensi-proposisi.svg", "alt": "Catatan aturan inferensi logika proposisi."},
+            {"type": "callout", "title": "Ingat", "items": ["Modus Ponens dan Modus Tollens adalah pola dasar untuk implikasi.", "Cocokkan susunan premis dengan aturan sebelum menarik kesimpulan.", "Argumen valid jika premis-premisnya mengimplikasikan kesimpulan."]},
         ]},
-        {"id": "step-2", "type": "quiz", "badge": "Latihan", "question": "Pada himpunan A = {1, 2}, relasi R = {(1,1), (2,2)} memiliki sifat…", "choices": [{"id": "A", "text": "Refleksif pada A"}, {"id": "B", "text": "Tidak refleksif"}, {"id": "C", "text": "Tidak memiliki pasangan"}, {"id": "D", "text": "Bukan relasi"}], "answer": "A", "explanation": "Setiap anggota A berpasangan dengan dirinya sendiri."},
-        {"id": "step-3", "type": "material", "badge": "Sifat Relasi", "title": "Refleksif, Simetris, Transitif", "content_blocks": [
-            {"type": "callout", "title": "Tiga sifat penting", "items": ["Refleksif: setiap <code>a</code> memenuhi <code>aRa</code>.", "Simetris: jika <code>aRb</code>, maka <code>bRa</code>.", "Transitif: jika <code>aRb</code> dan <code>bRc</code>, maka <code>aRc</code>."]},
+        {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Dari p implies q dan p, kesimpulan apa yang sah?", "choices": [{"id": "A", "text": "NOT p"}, {"id": "B", "text": "NOT q"}, {"id": "C", "text": "q"}, {"id": "D", "text": "p AND NOT q"}], "answer": "C", "explanation": "Ini bentuk Modus Ponens: p implies q, p, maka q."},
+        {"id": "step-3", "type": "material", "badge": "Validitas Argumen", "title": "Kenali Kekeliruan Penalaran", "content_blocks": [
+            {"type": "paragraph", "text": "Tidak semua kesimpulan yang terasa masuk akal mengikuti premis secara logis. Dua pola berikut sering tertukar dengan aturan yang valid."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/inferensi-kekeliruan.svg", "alt": "Catatan tentang validitas argumen dan kekeliruan inferensi."},
+            {"type": "callout", "title": "Uji argumen", "items": ["Ubah kalimat menjadi bentuk simbolik.", "Cek apakah bentuknya cocok dengan aturan valid.", "Jika perlu, gunakan tabel kebenaran untuk memastikan bentuk argumen selalu benar."]},
         ]},
+        {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Dari p implies q dan q, bolehkah kita menyimpulkan p?", "choices": [{"id": "A", "text": "Ya, dengan Modus Ponens"}, {"id": "B", "text": "Ya, dengan Modus Tollens"}, {"id": "C", "text": "Tidak, ini kekeliruan mengiyakan konsekuen"}, {"id": "D", "text": "Tidak, karena p dan q selalu salah"}], "answer": "C", "explanation": "Kesimpulan itu tidak valid: q mungkin benar karena alasan lain, meskipun p salah."},
     ]},
     "matdis-fungsi": {"steps": [
-        {"id": "step-1", "type": "material", "badge": "Fungsi", "title": "Pemetaan dari Domain", "content_blocks": [
-            {"type": "paragraph", "text": "Fungsi <code>f: A → B</code> memasangkan setiap anggota domain A dengan tepat satu anggota kodomain B. Hasil pemetaan yang benar-benar muncul disebut range."},
-            {"type": "callout", "title": "Jenis Fungsi", "items": ["Injektif: input berbeda menghasilkan output berbeda.", "Surjektif: setiap anggota kodomain menjadi hasil.", "Bijektif: sekaligus injektif dan surjektif."]},
+        {"id": "step-1", "type": "material", "badge": "Aturan Kuantor", "title": "Aturan Inferensi Logika Predikat", "content_blocks": [
+            {"type": "paragraph", "text": "Aturan inferensi predikat memakai kuantor untuk menarik kesimpulan tentang anggota domain. Empat aturan berikut menghubungkan pernyataan umum atau keberadaan dengan individu tertentu."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/inferensi-predikat.svg", "alt": "Catatan aturan instansiasi dan generalisasi kuantor."},
+            {"type": "callout", "title": "Gunakan konstanta dengan hati-hati", "items": ["Instansiasi universal berlaku untuk anggota domain tertentu mana pun.", "Generalisasi universal hanya sah jika contoh yang dipakai benar-benar sembarang.", "Instansiasi eksistensial memperkenalkan saksi baru, bukan nama individu yang sudah ditentukan."]},
         ]},
-        {"id": "step-2", "type": "quiz", "badge": "Latihan", "question": "Jika f(x) = 2x + 1, berapakah f(3)?", "choices": [{"id": "A", "text": "5"}, {"id": "B", "text": "6"}, {"id": "C", "text": "7"}, {"id": "D", "text": "8"}], "answer": "C", "explanation": "f(3) = 2(3) + 1 = 7."},
-        {"id": "step-3", "type": "material", "badge": "Komposisi", "title": "Komposisi Fungsi", "content_blocks": [
-            {"type": "paragraph", "text": "Komposisi <code>(g ∘ f)(x)</code> berarti memasukkan hasil f ke dalam g, yaitu <code>g(f(x))</code>. Urutan pengerjaan dimulai dari fungsi paling dalam."},
-            {"type": "code", "code": "f(x) = x + 1\ng(x) = 2x\n(g composition f)(3) = g(4) = 8"},
+        {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Dari FOR ALL x P(x), kesimpulan mana yang sah untuk anggota domain a?", "choices": [{"id": "A", "text": "P(a)"}, {"id": "B", "text": "NOT P(a)"}, {"id": "C", "text": "THERE EXISTS x NOT P(x)"}, {"id": "D", "text": "P(x) hanya untuk satu x"}], "answer": "A", "explanation": "Instansiasi universal membolehkan kita menerapkan P pada setiap anggota tertentu a dalam domain."},
+        {"id": "step-3", "type": "material", "badge": "Aturan Gabungan", "title": "Modus Ponens Universal", "content_blocks": [
+            {"type": "paragraph", "text": "Modus Ponens Universal menggabungkan instansiasi universal dan Modus Ponens: terapkan aturan umum pada individu tertentu, lalu gunakan premis tentang individu itu."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/inferensi-modus-ponens-universal.svg", "alt": "Catatan Modus Ponens Universal dengan contoh."},
+            {"type": "callout", "title": "Urutan langkah", "items": ["Dari FOR ALL x (P(x) implies Q(x)), ambil P(a) implies Q(a).", "Gabungkan dengan P(a) menggunakan Modus Ponens.", "Kesimpulannya Q(a)."]},
         ]},
+        {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Semua mahasiswa yang lulus sudah mengerjakan tugas. Ani lulus. Kesimpulan apa yang mengikuti?", "choices": [{"id": "A", "text": "Ani tidak mengerjakan tugas"}, {"id": "B", "text": "Ani mengerjakan tugas"}, {"id": "C", "text": "Semua orang bernama Ani lulus"}, {"id": "D", "text": "Tidak ada mahasiswa yang mengerjakan tugas"}], "answer": "B", "explanation": "Terapkan premis universal pada Ani, lalu gunakan Modus Ponens bersama premis bahwa Ani lulus."},
     ]},
     "matdis-pencacahan": {"steps": [
         {"id": "step-1", "type": "material", "badge": "Aturan Dasar", "title": "Aturan Penjumlahan dan Perkalian", "content_blocks": [

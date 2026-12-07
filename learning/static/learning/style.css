@@ -691,6 +691,11 @@ button, .btn-primary, .btn-secondary-sm, .btn-disabled {
     object-fit: contain;
 }
 
+.step-note-img {
+    max-height: none;
+    width: 100%;
+}
+
 .step-img-caption {
     margin-top: 0.75rem;
     font-size: 0.88rem;
