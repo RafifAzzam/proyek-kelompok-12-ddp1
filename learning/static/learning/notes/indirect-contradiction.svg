@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 696" role="img" aria-label="Proof by Contradiction">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f7f5ff"/><stop offset="1" stop-color="#eeebff"/></linearGradient></defs>
+<rect width="1000" height="696" rx="28" fill="url(#bg)"/>
+<rect x="36" y="28" width="246" height="34" rx="17" fill="#e1dcff"/>
+<text x="54" y="51" class="tag">CATATAN MATERI</text>
+<text x="36" y="108" class="title">Proof by Contradiction</text>
+<text x="36" y="140" class="subtitle">Untuk membuktikan P, andaikan NOT P benar lalu turunkan kontradiksi.</text>
+<rect x="36" y="160" width="928" height="166" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="198" class="section">Pola</text><circle cx="70" cy="225" r="4" fill="#6d5ce8"/><text x="88" y="232" class="body">Mulai dengan asumsi kebalikan dari hal yang ingin dibuktikan.</text><circle cx="70" cy="259" r="4" fill="#6d5ce8"/><text x="88" y="266" class="body">Gunakan definisi dan hasil yang diketahui sampai memperoleh R dan NOT R.</text><circle cx="70" cy="293" r="4" fill="#6d5ce8"/><text x="88" y="300" class="body">Asumsi awal tidak mungkin benar; maka P benar.</text><rect x="36" y="340" width="928" height="166" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="378" class="section">Contoh: akar 2 irasional</text><circle cx="70" cy="405" r="4" fill="#6d5ce8"/><text x="88" y="412" class="body">Andaikan akar 2 = a/b dalam bentuk paling sederhana.</text><circle cx="70" cy="439" r="4" fill="#6d5ce8"/><text x="88" y="446" class="body">Dari a^2 = 2b^2, a genap; tulis a = 2k. Maka b^2 = 2k^2, sehingga b juga genap.</text><circle cx="70" cy="473" r="4" fill="#6d5ce8"/><text x="88" y="480" class="body">a dan b sama-sama genap bertentangan dengan bentuk paling sederhana.</text><rect x="36" y="520" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="558" class="section">Ingat</text><circle cx="70" cy="585" r="4" fill="#6d5ce8"/><text x="88" y="592" class="body">Nyatakan kontradiksi yang muncul dengan jelas.</text><circle cx="70" cy="619" r="4" fill="#6d5ce8"/><text x="88" y="626" class="body">Jangan sekadar memperoleh hasil yang terasa janggal; tunjukkan bahwa hasil itu bertentangan dengan asumsi atau fakta yang sudah terbukti.</text>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; }
+.tag { font-size: 16px; font-weight: 700; fill: #5b4bd6; letter-spacing: 1px; }
+.title { font-size: 31px; font-weight: 700; fill: #242239; }
+.subtitle { font-size: 18px; fill: #5e5c70; }
+.section { font-size: 21px; font-weight: 700; fill: #5144c2; }
+.body { font-size: 19px; fill: #343346; }
+</style></svg>

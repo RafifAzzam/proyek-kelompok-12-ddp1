@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 662" role="img" aria-label="Proof by Contraposition">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f7f5ff"/><stop offset="1" stop-color="#eeebff"/></linearGradient></defs>
+<rect width="1000" height="662" rx="28" fill="url(#bg)"/>
+<rect x="36" y="28" width="246" height="34" rx="17" fill="#e1dcff"/>
+<text x="54" y="51" class="tag">CATATAN MATERI</text>
+<text x="36" y="108" class="title">Proof by Contraposition</text>
+<text x="36" y="140" class="subtitle">Untuk membuktikan P implies Q, buktikan kontraposisinya: NOT Q implies NOT P.</text>
+<rect x="36" y="160" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="198" class="section">Pola</text><circle cx="70" cy="225" r="4" fill="#6d5ce8"/><text x="88" y="232" class="body">P → Q ekuivalen dengan NOT Q → NOT P.</text><circle cx="70" cy="259" r="4" fill="#6d5ce8"/><text x="88" y="266" class="body">Asumsikan Q salah dan gunakan bukti langsung untuk menunjukkan P juga salah.</text><rect x="36" y="306" width="928" height="166" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="344" class="section">Contoh</text><circle cx="70" cy="371" r="4" fill="#6d5ce8"/><text x="88" y="378" class="body">Pernyataan: jika 3n + 2 ganjil, maka n ganjil.</text><circle cx="70" cy="405" r="4" fill="#6d5ce8"/><text x="88" y="412" class="body">Kontraposisi: jika n genap, maka 3n + 2 genap.</text><circle cx="70" cy="439" r="4" fill="#6d5ce8"/><text x="88" y="446" class="body">Jika n = 2k, maka 3n + 2 = 6k + 2 = 2(3k + 1), jadi genap.</text><rect x="36" y="486" width="928" height="132" rx="20" fill="#ffffff" stroke="#e5e1f5" stroke-width="2"/><text x="64" y="524" class="section">Kapan berguna?</text><circle cx="70" cy="551" r="4" fill="#6d5ce8"/><text x="88" y="558" class="body">Pilih kontraposisi jika asumsi NOT Q memberi definisi yang mudah digunakan.</text><circle cx="70" cy="585" r="4" fill="#6d5ce8"/><text x="88" y="592" class="body">Karena kontraposisi ekuivalen dengan implikasi awal, bukti ini membuktikan P implies Q.</text>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; }
+.tag { font-size: 16px; font-weight: 700; fill: #5b4bd6; letter-spacing: 1px; }
+.title { font-size: 31px; font-weight: 700; fill: #242239; }
+.subtitle { font-size: 18px; fill: #5e5c70; }
+.section { font-size: 21px; font-weight: 700; fill: #5144c2; }
+.body { font-size: 19px; fill: #343346; }
+</style></svg>

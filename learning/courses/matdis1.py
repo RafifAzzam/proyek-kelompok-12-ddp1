@@ -39,8 +39,8 @@ RAW_TOPICS = [
         "description": "Pembuktian untuk menunjukkan kebenaran dari sebuah pernyataan.",
         "badge": "🧮",
         "lessons": [
-            {"id": "matdis-pencacahan", "title": "Direct Proof", "duration": "8 menit", "summary": "Membuktikan kebenaran pernyataan secara langsung dari asumsi ke kesimpulan.", "is_locked": True},
-            {"id": "matdis-pencacahan", "title": "Indirect Proof", "duration": "8 menit", "summary": "Membuktikan kebenaran pernyataan secara tidak langsung (kontraposisi/kontradiksi).", "is_locked": True},
+            {"id": "matdis-direct-proof", "title": "Direct Proof", "duration": "8 menit", "summary": "Membuktikan kebenaran pernyataan secara langsung dari asumsi ke kesimpulan.", "is_locked": True},
+            {"id": "matdis-indirect-proof", "title": "Indirect Proof", "duration": "8 menit", "summary": "Membuktikan kebenaran pernyataan secara tidak langsung (kontraposisi/kontradiksi).", "is_locked": True},
         ],
     },
 ]
@@ -52,19 +52,19 @@ RAW_LESSONS = {
         "steps": [
             {"id": "step-1", "type": "material", "badge": "Konsep Dasar", "title": "Apa Itu Proposisi?", "content_blocks": [
                 {"type": "paragraph", "text": "<strong>Proposisi</strong> adalah kalimat deklaratif yang mempunyai tepat satu nilai kebenaran: benar (True) atau salah (False). Proposisi dapat dinyatakan dengan huruf seperti <code>p</code> dan <code>q</code>, lalu digabungkan menjadi proposisi majemuk."},
-                {"type": "code", "code": "p: 2 + 3 = 5                       # True\nq: Jakarta adalah ibu kota Australia    # False\nr: x > 3                             # kalimat terbuka\ns: Berapa nilai x?                   # pertanyaan"},
+                {"type": "image", "is_note": True, "src": "/static/learning/notes/proposisi-konsep.svg", "alt": "Catatan materi tentang definisi dan contoh proposisi."},
                 {"type": "callout", "title": "Cara mengenali proposisi", "items": ["Kalimat deklaratif yang dapat dinilai benar atau salah adalah proposisi.", "Pertanyaan dan perintah bukan proposisi.", "Kalimat terbuka seperti <code>x &gt; 3</code> belum memiliki nilai kebenaran sebelum nilai x ditentukan."]},
             ]},
             {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Pernyataan manakah yang merupakan proposisi?", "choices": [{"id": "A", "text": "Tolong tutup pintu."}, {"id": "B", "text": "Bulan November memiliki 30 hari."}, {"id": "C", "text": "Berapa hasil 15 * 4?"}, {"id": "D", "text": "x - 5 > 0"}], "answer": "B", "explanation": "B adalah kalimat deklaratif dengan nilai kebenaran yang pasti."},
             {"id": "step-3", "type": "material", "badge": "Operator Logika", "title": "Menggabungkan Proposisi", "content_blocks": [
                 {"type": "paragraph", "text": "Operator logika membentuk proposisi majemuk dari proposisi sederhana. Nilai kebenaran hasilnya ditentukan oleh operator dan nilai setiap proposisi."},
-                {"type": "code", "code": "NOT / negasi       NOT p      kebalikan nilai p\nAND / konjungsi    p AND q    benar jika keduanya benar\nOR / disjungsi     p OR q     benar jika minimal satu benar\nXOR / eksklusif    p XOR q    benar jika tepat satu benar\nImplikasi          p -> q     salah hanya saat p benar, q salah\nBiimplikasi        p <-> q    benar jika nilai p dan q sama"},
+                {"type": "image", "is_note": True, "src": "/static/learning/notes/proposisi-operator.svg", "alt": "Catatan materi tentang operator logika."},
                 {"type": "callout", "title": "Ingat arti operator", "items": ["<code>p OR q</code> bersifat inklusif: benar jika p, q, atau keduanya benar.", "<code>p -> q</code> hanya salah saat p benar dan q salah; p disebut syarat cukup dan q syarat perlu.", "<code>p <-> q</code> benar ketika kedua proposisi memiliki nilai yang sama."]},
             ]},
             {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Jika p = True dan q = False, nilai p AND (NOT q)?", "choices": [{"id": "A", "text": "True"}, {"id": "B", "text": "False"}, {"id": "C", "text": "Tidak dapat ditentukan"}, {"id": "D", "text": "Sama dengan q"}], "answer": "A", "explanation": "NOT q bernilai True, sehingga True AND True menghasilkan True."},
             {"id": "step-5", "type": "material", "badge": "Tabel Kebenaran", "title": "Menyusun Tabel Kebenaran", "content_blocks": [
                 {"type": "paragraph", "text": "Tabel kebenaran memuat hasil ekspresi untuk semua kombinasi nilai proposisi. Jika ada n proposisi berbeda, jumlah barisnya <code>2 pangkat n</code>: dua proposisi menghasilkan 4 baris dan tiga proposisi menghasilkan 8 baris."},
-                {"type": "code", "code": "p      q      NOT p  p AND q  p OR q  p -> q  p <-> q\nB      B      S      B        B       B       B\nB      S      S      S        B       S       S\nS      B      B      S        B       B       S\nS      S      B      S        S       B       B\n\nB = Benar, S = Salah"},
+                {"type": "image", "is_note": True, "src": "/static/learning/notes/proposisi-truth-table.svg", "alt": "Catatan materi tentang tabel kebenaran."},
                 {"type": "callout", "title": "Langkah mengerjakan", "items": ["Tuliskan semua kombinasi nilai variabel, lalu buat kolom untuk subekspresi.", "Kerjakan sesuai tanda kurung dan presedensi: NOT, AND, OR, implikasi, lalu biimplikasi. Tanda kurung didahulukan.", "Tentukan hasil operator utama (operator paling luar) dari kolom-kolom sebelumnya.", "Ekspresi yang selalu benar disebut tautologi; yang selalu salah disebut kontradiksi."]},
             ]},
             {"id": "step-6", "type": "quiz", "badge": "Latihan 3", "question": "Jika p = False dan q = False, nilai p implies q?", "choices": [{"id": "A", "text": "False"}, {"id": "B", "text": "True"}, {"id": "C", "text": "Tidak terdefinisi"}, {"id": "D", "text": "Bergantung pada p"}], "answer": "B", "explanation": "Implikasi hanya salah ketika p benar dan q salah."},
@@ -164,17 +164,35 @@ RAW_LESSONS = {
         ]},
         {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Semua mahasiswa yang lulus sudah mengerjakan tugas. Ani lulus. Kesimpulan apa yang mengikuti?", "choices": [{"id": "A", "text": "Ani tidak mengerjakan tugas"}, {"id": "B", "text": "Ani mengerjakan tugas"}, {"id": "C", "text": "Semua orang bernama Ani lulus"}, {"id": "D", "text": "Tidak ada mahasiswa yang mengerjakan tugas"}], "answer": "B", "explanation": "Terapkan premis universal pada Ani, lalu gunakan Modus Ponens bersama premis bahwa Ani lulus."},
     ]},
-    "matdis-pencacahan": {"steps": [
-        {"id": "step-1", "type": "material", "badge": "Aturan Dasar", "title": "Aturan Penjumlahan dan Perkalian", "content_blocks": [
-            {"type": "paragraph", "text": "Aturan penjumlahan dipakai untuk pilihan yang saling lepas (pilih A atau B). Aturan perkalian dipakai untuk tahapan berurutan (lakukan A lalu B)."},
-            {"type": "code", "code": "3 pilihan minuman dan 2 pilihan ukuran\nBanyak kombinasi = 3 times 2 = 6"},
+    "matdis-direct-proof": {"steps": [
+        {"id": "step-1", "type": "material", "badge": "Metode Langsung", "title": "Menyusun Direct Proof", "content_blocks": [
+            {"type": "paragraph", "text": "Dalam bukti langsung, mulai dari asumsi pada teorema dan turunkan kesimpulan menggunakan definisi, aksioma, aturan inferensi, atau hasil yang telah dibuktikan."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/direct-proof.svg", "alt": "Catatan langkah Direct Proof dan contoh bilangan ganjil."},
+            {"type": "callout", "title": "Untuk teorema universal", "items": ["Ambil satu anggota domain sembarang.", "Asumsikan bagian jika (hipotesis) benar, lalu tunjukkan maka (kesimpulan) benar.", "Jelaskan alasan tiap langkah sampai kesimpulan terbukti."]},
         ]},
-        {"id": "step-2", "type": "quiz", "badge": "Latihan", "question": "Ada 4 baju dan 3 celana. Berapa pasangan pakaian yang dapat dipilih?", "choices": [{"id": "A", "text": "7"}, {"id": "B", "text": "12"}, {"id": "C", "text": "16"}, {"id": "D", "text": "24"}], "answer": "B", "explanation": "Untuk setiap baju ada 3 pilihan celana, jadi 4 × 3 = 12."},
-        {"id": "step-3", "type": "material", "badge": "Permutasi dan Kombinasi", "title": "Urutan Penting atau Tidak?", "content_blocks": [
-            {"type": "paragraph", "text": "Permutasi menghitung susunan saat urutan penting. Kombinasi menghitung pemilihan saat urutan tidak penting."},
-            {"type": "code", "code": "Permutasi: P(n,r) = n! / (n-r)!\nKombinasi: C(n,r) = n! / (r!(n-r)!)"},
+        {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Untuk membuktikan 'jika n ganjil maka n kuadrat ganjil' secara langsung, asumsi awal yang tepat adalah...", "choices": [{"id": "A", "text": "Misalkan n = 2k untuk bilangan bulat k"}, {"id": "B", "text": "Misalkan n = 2k + 1 untuk bilangan bulat k"}, {"id": "C", "text": "Misalkan n kuadrat ganjil"}, {"id": "D", "text": "Misalkan n bilangan prima"}], "answer": "B", "explanation": "Definisi bilangan ganjil menyatakan n = 2k + 1 untuk suatu bilangan bulat k. Dari bentuk ini kita turunkan bahwa n kuadrat ganjil."},
+        {"id": "step-3", "type": "material", "badge": "Kasus Khusus", "title": "Bukti Trivial dan Vacuous", "content_blocks": [
+            {"type": "paragraph", "text": "Kadang sebuah implikasi dapat dibuktikan langsung karena kesimpulannya sudah benar, atau karena hipotesisnya salah. Keduanya adalah kasus khusus pembuktian pernyataan berkondisi."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/direct-proof-special.svg", "alt": "Catatan bukti trivial, vacuous, dan istilah teorema."},
+            {"type": "callout", "title": "Istilah dalam bukti", "items": ["Teorema adalah pernyataan yang dibuktikan; lemma adalah hasil bantu.", "Corollary mengikuti langsung dari teorema.", "Conjecture adalah dugaan yang belum memiliki bukti atau sanggahan."]},
         ]},
+        {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Jika hipotesis P pada pernyataan P implies Q diketahui salah, jenis bukti khusus apa yang menunjukkan implikasi itu benar?", "choices": [{"id": "A", "text": "Bukti vacuous"}, {"id": "B", "text": "Bukti trivial"}, {"id": "C", "text": "Kontradiksi"}, {"id": "D", "text": "Kontraposisi"}], "answer": "A", "explanation": "Implikasi dengan hipotesis salah selalu benar; ini disebut bukti vacuous."},
     ]},
+    "matdis-indirect-proof": {"steps": [
+        {"id": "step-1", "type": "material", "badge": "Kontraposisi", "title": "Proof by Contraposition", "content_blocks": [
+            {"type": "paragraph", "text": "Untuk membuktikan pernyataan jika P maka Q, kita boleh membuktikan kontraposisinya: jika bukan Q maka bukan P. Keduanya ekuivalen secara logika."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/indirect-contraposition.svg", "alt": "Catatan metode kontraposisi dengan contoh bilangan ganjil."},
+            {"type": "callout", "title": "Pilih kontraposisi saat lebih mudah", "items": ["Tulis NOT Q implies NOT P dengan urutan dan negasi yang tepat.", "Asumsikan NOT Q, lalu gunakan bukti langsung untuk memperoleh NOT P.", "Bukti ini tetap membuktikan pernyataan awal karena kontraposisi ekuivalen dengannya."]},
+        ]},
+        {"id": "step-2", "type": "quiz", "badge": "Latihan 1", "question": "Kontraposisi dari 'jika 3n + 2 ganjil, maka n ganjil' adalah...", "choices": [{"id": "A", "text": "Jika n ganjil, maka 3n + 2 ganjil"}, {"id": "B", "text": "Jika n genap, maka 3n + 2 genap"}, {"id": "C", "text": "Jika 3n + 2 genap, maka n ganjil"}, {"id": "D", "text": "Jika n genap, maka 3n + 2 ganjil"}], "answer": "B", "explanation": "Negasikan kesimpulan dan hipotesis, lalu tukar urutannya: jika n genap, maka 3n + 2 genap."},
+        {"id": "step-3", "type": "material", "badge": "Kontradiksi", "title": "Proof by Contradiction", "content_blocks": [
+            {"type": "paragraph", "text": "Untuk membuktikan P dengan kontradiksi, andaikan kebalikan NOT P benar. Jika asumsi itu menghasilkan dua pernyataan yang saling bertentangan, asumsi awal tidak mungkin benar sehingga P terbukti."},
+            {"type": "image", "is_note": True, "src": "/static/learning/notes/indirect-contradiction.svg", "alt": "Catatan proof by contradiction dengan contoh akar dua irasional."},
+            {"type": "callout", "title": "Tunjukkan pertentangannya", "items": ["Mulai dari negasi pernyataan yang ingin dibuktikan.", "Turunkan kontradiksi yang jelas, misalnya suatu bilangan sekaligus genap dan ganjil.", "Jelaskan mengapa kontradiksi itu menolak asumsi awal."]},
+        ]},
+        {"id": "step-4", "type": "quiz", "badge": "Latihan 2", "question": "Langkah pertama proof by contradiction untuk membuktikan P adalah...", "choices": [{"id": "A", "text": "Mengasumsikan P salah (NOT P)"}, {"id": "B", "text": "Mengasumsikan P benar"}, {"id": "C", "text": "Membuktikan Q tanpa premis"}, {"id": "D", "text": "Mengganti P dengan Q"}], "answer": "A", "explanation": "Metode kontradiksi dimulai dengan mengasumsikan negasi dari pernyataan yang hendak dibuktikan, lalu menunjukkan asumsi itu menimbulkan kontradiksi."},
+    ]},
+
 }
 
 
