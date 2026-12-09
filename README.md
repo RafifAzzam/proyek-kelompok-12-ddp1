@@ -26,7 +26,7 @@ Pastikan Git dan Python sudah terinstal.
 Proyek ini menggunakan Django 6.1.3 dan
 mendukung Python 3.12, 3.13, 3.14, atau 3.15.
 
-Langkah berikut menggunakan Windows PowerShell.
+### Windows
 
 Clone repositori dari GitHub, kemudian masuk ke folder proyek:
 
@@ -48,6 +48,30 @@ Buka <http://127.0.0.1:8000/> di browser. Untuk menghentikan server, tekan `Ctrl
 
 ```powershell
 .\.venv\Scripts\python.exe manage.py runserver
+```
+
+### macOS dan Linux
+
+Pastikan Git dan Python 3.12, 3.13, 3.14, atau 3.15 sudah terinstal. Clone repositori dari GitHub, kemudian masuk ke folder proyek:
+
+```bash
+git clone https://github.com/RafifAzzam/proyek-kelompok-12-ddp1.git
+cd proyek-kelompok-12-ddp1
+```
+
+Buat virtual environment, pasang dependensi, siapkan database lokal, lalu jalankan server:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python manage.py migrate
+.venv/bin/python manage.py runserver
+```
+
+Buka <http://127.0.0.1:8000/> di browser. Untuk menghentikan server, tekan `Ctrl+C` di terminal. Pada penggunaan berikutnya, jalankan perintah `runserver` dari folder proyek:
+
+```bash
+.venv/bin/python manage.py runserver
 ```
 
 ## Struktur folder
@@ -93,15 +117,4 @@ Jalankan pengujian Django dengan perintah berikut:
 .\.venv\Scripts\python.exe manage.py test
 ```
 
-## Kontribusi kelompok
 
-Kerjakan perubahan pada branch masing-masing atau branch fitur, lalu ajukan perubahan ke branch utama melalui pull request. Sebelum mengirim perubahan, tarik pembaruan terbaru dan pastikan aplikasi dapat dijalankan.
-
-Gunakan pesan commit yang singkat dan menjelaskan perubahan, misalnya:
-
-```text
-Tambah materi perulangan for
-Perbaiki tampilan kuis di layar kecil
-```
-
-Setiap anggota sebaiknya melakukan commit dari akun GitHub masing-masing untuk mencatat kontribusi sesuai pekerjaan yang dibuat. Jangan memasukkan `.venv`, database lokal, atau informasi rahasia ke repositori; aturan `.gitignore` sudah membantu mengecualikan beberapa berkas lokal tersebut.
